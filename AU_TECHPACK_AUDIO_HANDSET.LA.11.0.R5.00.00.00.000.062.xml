@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote fetch="https://git.codelinaro.org/clo/la" name="clo-la"/>
+    <default remote="clo-la" revision="dummy_revision" sync-c="true" sync-tags="false"/>
+    <project remote="clo-la" name="platform/hardware/qcom/audio-ar" path="vendor/qcom/opensource/audio-hal/primary-hal" revision="a5bcee9e5f61ef0878760fd771ae36d4c3c9b35c" upstream="refs/heads/audio-ahal-handset.lnx.11.0.r7-rel" groups="base">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/audio_vendor_product.mk" src="configs/audio_vendor_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/audio-techpack.mk" src="configs/audio-techpack.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/args" path="vendor/qcom/opensource/args" revision="f9cd0037e35fa4530e0fcaaa97866af0b16572f8" upstream="refs/heads/audio-core-handset.lnx.11.0.r6-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/audio-hal/st-hal-ar" path="vendor/qcom/opensource/audio-hal/st-hal" revision="75cee97ebbef29e769a2e7b2352831f82736a208" upstream="refs/heads/audio-ahal-handset.lnx.11.0.r7-rel" groups="hal"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/audio_ftm" path="vendor/qcom/opensource/audio_ftm" revision="88f3aa8b30e2203f7b1144a7ac175a47a1be910a" upstream="refs/heads/audio-core-handset.lnx.11.0.r6-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/audio_mcs" path="vendor/qcom/opensource/audio_mcs" revision="709ff7feb690868bf81c6596e448e8624e636f47" upstream="refs/heads/audio-core-handset.lnx.11.0.r6-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/audioreach-conf" path="vendor/qcom/opensource/audioreach-conf" revision="69b0a3272e0033c4f6290a53684891fd732305a3" upstream="refs/heads/audio-core-handset.lnx.11.0.r6-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/meta-audioreach" path="layers/meta-qti-audio/recipes-audioreach" revision="18a284a42240619bfd70517a04577f63480f4ceb" upstream="refs/heads/audio-core-handset.lnx.11.0.r6-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/agm" path="vendor/qcom/opensource/agm" revision="9ba9251ed51b234f40b83341f03646ca183ca2be" upstream="refs/heads/audio-core-handset.lnx.11.0.r6-rel" groups="hal"/>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/arpal-lx" path="vendor/qcom/opensource/pal" revision="2a9d9a758bdd6b9368fdaae80dd6e69966ee8d3c" upstream="refs/heads/audio-core-handset.lnx.11.0.r6-rel" groups="hal"/>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/audio-devicetree" path="vendor/qcom/opensource/audio-devicetree" revision="25ce700fa9efba37e35338826ce9cc38138086c5" upstream="refs/heads/audio-kernel-handset.lnx.11.0.r6-rel" groups="kernel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/audio-kernel-ar" path="vendor/qcom/opensource/audio-kernel" revision="4dc8a595771719afd950609f1a31c85499a54b79" upstream="refs/heads/audio-kernel-handset.lnx.11.0.r6-rel" groups="kernel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/audio_kernel_vendor_board.mk" src="audio_kernel_vendor_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/audio_kernel_product_board.mk" src="audio_kernel_product_board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/audio-vibrator" path="vendor/qcom/opensource/audio-vibrator" revision="da6e63271563a1f92cd3bfef872027f4f086ea02" upstream="refs/heads/audio-ahal-handset.lnx.11.0.r7-rel"/>
+</manifest>
